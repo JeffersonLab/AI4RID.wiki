@@ -8,5 +8,5 @@ AI4RID is a group effort to coordinate AI activities at CLAS12 for physics react
 Several Presentations by participants:
 
 - Derek - Reaction Identification with [Boosted Decision Trees](https://github.com/JeffersonLab/AI4RID/blob/main/presentations/10_03_22_Intro_Glazier.pdf)
-- Richard - [J/psi with ML](presentations/10_03_22-Richard-Tyson.pdf)
+- Richard - [J/psi with ML](https://github.com/JeffersonLab/AI4RID/blob/main/presentations/10_03_22-Richard-Tyson.pdf)
 
