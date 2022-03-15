@@ -21,7 +21,7 @@ Discussion on how to involve more people in trying AI/ML. It may be useful to st
 - preparing curated data sets for the on going projects and have a code available for people to try.
 - have Jupiter notebook examples, for people to just jump into it.
 - we may have tutorial sessions, with larger audience to show available tools 
--- ROOT examples perhaps (Derek agreed tentatively)
--- Python examples (no one agreed yet, looking for volunteers)
--- Java example (Gagik agreed)
+ - ROOT examples perhaps (Derek agreed tentatively)
+ - Python examples (no one agreed yet, looking for volunteers)
+ - Java example (Gagik agreed)
 
