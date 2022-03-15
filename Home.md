@@ -18,6 +18,7 @@ Discussion:
 There was a general discussion on how to merge efforts on AI developments for CLAS12.
 - should there be standard software package everyone uses ?
 - how do we integrate machine learning into workflow ?
+- May be standard data structures should be used ? 
 
 Discussion on how to involve more people in trying AI/ML. It may be useful to start with:
 
