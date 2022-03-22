@@ -2,7 +2,7 @@
 
 AI4RID is a group effort to coordinate AI activities at CLAS12 for physics reaction identification.
 
-#### Minutes of First meeting (March 10th/2022)
+#### Minutes of First meeting (March 10/2022)
 
 
 Participants: Derek Glazier, Richard Tyson, Gagik Gavalian, Bryan McKinnon, Will Brooks, Nick Zachariou, Noemie Pilleux, ....
@@ -29,7 +29,10 @@ Discussion on how to involve more people in trying AI/ML. It may be useful to st
    * Python examples (no one agreed yet, looking for volunteers)
    * Java example (Gagik agreed)
 
-As a long term plan we need to create a knowledge base for everyone in CLAS12 collaboration, this will help people to get started with their project.
+#### Agenda for Meeting (March 24/2022)
+
+As a long term plan we need to create a knowledge base for everyone in CLAS12 collaboration, 
+this will help people to get started with their project.
 
 - Establish which variables are suitable for reaction ID (they will not all be, just using 4-vectors for example might lead to biasing results depending on how they are trained)
 - What are the best classifiers and how to configure them. (depends on the framework used)
